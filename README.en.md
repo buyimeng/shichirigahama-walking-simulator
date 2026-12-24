@@ -48,7 +48,7 @@ Made by the author and friend JJ. AI assistant model: GPT 6.3 Astra.
 
 This is an unofficial fan work and does not imply participation or endorsement by any organization along the line. Geographic data comes from Kanagawa Prefecture's airborne laser survey data (CC BY 4.0), PLATEAU 3D city models and GSI tiles; materials and sky come from Poly Haven (CC0); full font and Godot license texts are in `Credits/` inside the game package. Do not use it for real-world navigation, construction surveying or commercial assets.
 
-The cover and icon are pure vector redraws based on the composition of 663highland's photo of Shichirigahama High School (CC BY-SA 4.0, Wikimedia Commons), and are shared under CC BY-SA 4.0 as well.
+The cover is a flat-vector style illustration (AI-assisted, with characters and uniforms based on official designs; an unofficial fan drawing). The square icon is a pure vector redraw based on the composition of 663highland's photo of Shichirigahama High School (CC BY-SA 4.0, Wikimedia Commons), shared under CC BY-SA 4.0 as well.
 
 ## Disclaimer
 
